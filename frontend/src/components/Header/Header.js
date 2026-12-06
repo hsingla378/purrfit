@@ -26,7 +26,7 @@ import {
 } from "@chakra-ui/icons";
 import "./Header.css";
 import { Link, Link as ReactRouterLink } from "react-router-dom";
-import { Link as ChakraLink, LinkProps } from "@chakra-ui/react";
+import { Link as ChakraLink } from "@chakra-ui/react";
 import { HashLink } from "react-router-hash-link";
 
 export default function Header({ isLoggedin, setIsLoggedin }) {

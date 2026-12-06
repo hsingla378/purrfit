@@ -8,7 +8,6 @@ import {
   Text,
   Button,
   Icon,
-  IconProps,
   Image,
 } from "@chakra-ui/react";
 

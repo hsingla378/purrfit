@@ -24,7 +24,7 @@ import {
   SkeletonText,
 } from "@chakra-ui/react";
 import { Link as ReactRouterLink } from "react-router-dom";
-import { Link as ChakraLink, LinkProps } from "@chakra-ui/react";
+import { Link as ChakraLink } from "@chakra-ui/react";
 import "./Dashboard.css";
 import ActivitiesByArea from "./ActivitiesByArea";
 import ActivitiesCompleted from "./ActivitiesCompleted";

@@ -37,7 +37,7 @@ import {
   useDisclosure,
 } from "@chakra-ui/react";
 import { Link as ReactRouterLink } from "react-router-dom";
-import { Link as ChakraLink, LinkProps } from "@chakra-ui/react";
+import { Link as ChakraLink } from "@chakra-ui/react";
 import "./Dashboard.css";
 import { DeleteIcon, AddIcon } from "@chakra-ui/icons";
 
